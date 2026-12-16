@@ -20,11 +20,11 @@
 
 [تفاصيل الحملة](https://github.com/nawafaldakan1/notary-services-campaign)
 
-### [ثيم متجر عطور](https://github.com/nawafaldakan1/perfume-preview)
+### [ثيم متجر عطور](https://github.com/nawafaldakan1/perfume-store-theme)
 
 واجهة متجر بالعربية والإنجليزية لمنصة سلة، مبنية على ثيم Raed. المعاينة تجريبية والشراء فيها لا يعمل.
 
-[افتح المعاينة](https://nawafaldakan1.github.io/perfume-preview/)
+[افتح المعاينة](https://nawafaldakan1.github.io/perfume-store-theme/)
 
 ## الأدوات
 
