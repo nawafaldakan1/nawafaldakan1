@@ -28,7 +28,7 @@
 
 ## الأدوات
 
-HTML وCSS وJavaScript وThree.js، وأستعين بـ Claude Code في التنفيذ.
+أشتغل بـ HTML وCSS وJavaScript وThree.js، وأستعين بـ Claude Code في التنفيذ.
 
 </div>
 
